@@ -1,153 +1,300 @@
 {
-    "update_time": "資料日期: 20261209 (更新於 2026-12-09 23:58:32)",
-    "total_count": 21,
+    "update_time": "資料日期: 20261210 (更新於 2026-12-11 02:28:33)",
+    "total_count": 42,
     "data": [
         {
-            "StockID": "2412",
-            "Name": "中華電          ",
-            "Foreign_True_Long": 3289,
-            "Trust_True_Long": 89,
-            "Dealer_True_Long": 44
+            "StockID": "2610",
+            "Name": "華航            ",
+            "Foreign_True_Long": 10385,
+            "Trust_True_Long": 9156,
+            "Dealer_True_Long": 581
         },
         {
-            "StockID": "2886",
-            "Name": "兆豐金          ",
-            "Foreign_True_Long": 3183,
-            "Trust_True_Long": 661,
-            "Dealer_True_Long": 394
+            "StockID": "2408",
+            "Name": "南亞科          ",
+            "Foreign_True_Long": 2978,
+            "Trust_True_Long": 15,
+            "Dealer_True_Long": 106
         },
         {
-            "StockID": "9904",
-            "Name": "寶成            ",
-            "Foreign_True_Long": 2150,
-            "Trust_True_Long": 8,
-            "Dealer_True_Long": 113
+            "StockID": "6285",
+            "Name": "啟碁            ",
+            "Foreign_True_Long": 1792,
+            "Trust_True_Long": 1067,
+            "Dealer_True_Long": 489
         },
         {
             "StockID": "2884",
             "Name": "玉山金          ",
-            "Foreign_True_Long": 1037,
-            "Trust_True_Long": 615,
-            "Dealer_True_Long": 351
+            "Foreign_True_Long": 1683,
+            "Trust_True_Long": 323,
+            "Dealer_True_Long": 309
         },
         {
-            "StockID": "2880",
-            "Name": "華南金          ",
-            "Foreign_True_Long": 863,
-            "Trust_True_Long": 20,
-            "Dealer_True_Long": 133
+            "StockID": "3704",
+            "Name": "合勤控          ",
+            "Foreign_True_Long": 1542,
+            "Trust_True_Long": 1,
+            "Dealer_True_Long": 10
         },
         {
-            "StockID": "2603",
-            "Name": "長榮            ",
-            "Foreign_True_Long": 820,
-            "Trust_True_Long": 539,
+            "StockID": "2454",
+            "Name": "聯發科          ",
+            "Foreign_True_Long": 1491,
+            "Trust_True_Long": 8,
+            "Dealer_True_Long": 94
+        },
+        {
+            "StockID": "5880",
+            "Name": "合庫金          ",
+            "Foreign_True_Long": 1286,
+            "Trust_True_Long": 0,
+            "Dealer_True_Long": 94
+        },
+        {
+            "StockID": "2312",
+            "Name": "金寶            ",
+            "Foreign_True_Long": 1275,
+            "Trust_True_Long": 2,
+            "Dealer_True_Long": 13
+        },
+        {
+            "StockID": "8150",
+            "Name": "南茂            ",
+            "Foreign_True_Long": 1119,
+            "Trust_True_Long": 2,
+            "Dealer_True_Long": 64
+        },
+        {
+            "StockID": "1326",
+            "Name": "台化            ",
+            "Foreign_True_Long": 980,
+            "Trust_True_Long": 112,
+            "Dealer_True_Long": 93
+        },
+        {
+            "StockID": "3035",
+            "Name": "智原            ",
+            "Foreign_True_Long": 911,
+            "Trust_True_Long": 1,
+            "Dealer_True_Long": 178
+        },
+        {
+            "StockID": "2498",
+            "Name": "宏達電          ",
+            "Foreign_True_Long": 876,
+            "Trust_True_Long": 1,
+            "Dealer_True_Long": 1
+        },
+        {
+            "StockID": "3023",
+            "Name": "信邦            ",
+            "Foreign_True_Long": 871,
+            "Trust_True_Long": 227,
+            "Dealer_True_Long": 36
+        },
+        {
+            "StockID": "6446",
+            "Name": "藥華藥          ",
+            "Foreign_True_Long": 794,
+            "Trust_True_Long": 219,
+            "Dealer_True_Long": 9
+        },
+        {
+            "StockID": "2885",
+            "Name": "元大金          ",
+            "Foreign_True_Long": 716,
+            "Trust_True_Long": 444,
+            "Dealer_True_Long": 220
+        },
+        {
+            "StockID": "5469",
+            "Name": "瀚宇博          ",
+            "Foreign_True_Long": 608,
+            "Trust_True_Long": 1,
+            "Dealer_True_Long": 37
+        },
+        {
+            "StockID": "6239",
+            "Name": "力成            ",
+            "Foreign_True_Long": 436,
+            "Trust_True_Long": 3,
+            "Dealer_True_Long": 79
+        },
+        {
+            "StockID": "3045",
+            "Name": "台灣大          ",
+            "Foreign_True_Long": 416,
+            "Trust_True_Long": 31,
             "Dealer_True_Long": 148
+        },
+        {
+            "StockID": "3029",
+            "Name": "零壹            ",
+            "Foreign_True_Long": 410,
+            "Trust_True_Long": 104,
+            "Dealer_True_Long": 33
+        },
+        {
+            "StockID": "2474",
+            "Name": "可成            ",
+            "Foreign_True_Long": 376,
+            "Trust_True_Long": 65,
+            "Dealer_True_Long": 84
+        },
+        {
+            "StockID": "4961",
+            "Name": "天鈺            ",
+            "Foreign_True_Long": 341,
+            "Trust_True_Long": 119,
+            "Dealer_True_Long": 15
+        },
+        {
+            "StockID": "2851",
+            "Name": "中再保          ",
+            "Foreign_True_Long": 304,
+            "Trust_True_Long": 247,
+            "Dealer_True_Long": 83
+        },
+        {
+            "StockID": "3596",
+            "Name": "智易            ",
+            "Foreign_True_Long": 292,
+            "Trust_True_Long": 103,
+            "Dealer_True_Long": 2
+        },
+        {
+            "StockID": "8070",
+            "Name": "長華*           ",
+            "Foreign_True_Long": 264,
+            "Trust_True_Long": 2,
+            "Dealer_True_Long": 37
+        },
+        {
+            "StockID": "2441",
+            "Name": "超豐            ",
+            "Foreign_True_Long": 246,
+            "Trust_True_Long": 2,
+            "Dealer_True_Long": 3
+        },
+        {
+            "StockID": "3661",
+            "Name": "世芯-KY         ",
+            "Foreign_True_Long": 230,
+            "Trust_True_Long": 13,
+            "Dealer_True_Long": 30
         },
         {
             "StockID": "6176",
             "Name": "瑞儀            ",
-            "Foreign_True_Long": 547,
+            "Foreign_True_Long": 177,
             "Trust_True_Long": 1,
-            "Dealer_True_Long": 4
+            "Dealer_True_Long": 25
         },
         {
-            "StockID": "2382",
-            "Name": "廣達            ",
-            "Foreign_True_Long": 470,
-            "Trust_True_Long": 32,
-            "Dealer_True_Long": 474
-        },
-        {
-            "StockID": "5876",
-            "Name": "上海商銀        ",
-            "Foreign_True_Long": 274,
-            "Trust_True_Long": 8,
-            "Dealer_True_Long": 151
-        },
-        {
-            "StockID": "3022",
-            "Name": "威強電          ",
-            "Foreign_True_Long": 184,
+            "StockID": "2436",
+            "Name": "偉詮電          ",
+            "Foreign_True_Long": 156,
             "Trust_True_Long": 1,
+            "Dealer_True_Long": 0
+        },
+        {
+            "StockID": "1319",
+            "Name": "東陽            ",
+            "Foreign_True_Long": 148,
+            "Trust_True_Long": 60,
+            "Dealer_True_Long": 65
+        },
+        {
+            "StockID": "6782",
+            "Name": "視陽            ",
+            "Foreign_True_Long": 135,
+            "Trust_True_Long": 43,
+            "Dealer_True_Long": 26
+        },
+        {
+            "StockID": "2451",
+            "Name": "創見            ",
+            "Foreign_True_Long": 120,
+            "Trust_True_Long": 85,
+            "Dealer_True_Long": 6
+        },
+        {
+            "StockID": "2006",
+            "Name": "東和鋼鐵        ",
+            "Foreign_True_Long": 109,
+            "Trust_True_Long": 727,
             "Dealer_True_Long": 19
         },
         {
-            "StockID": "6805",
-            "Name": "富世達          ",
-            "Foreign_True_Long": 183,
-            "Trust_True_Long": 138,
-            "Dealer_True_Long": 4
-        },
-        {
-            "StockID": "6472",
-            "Name": "保瑞            ",
-            "Foreign_True_Long": 151,
-            "Trust_True_Long": 70,
-            "Dealer_True_Long": 30
-        },
-        {
-            "StockID": "4576",
-            "Name": "大銀微系統      ",
-            "Foreign_True_Long": 104,
-            "Trust_True_Long": 43,
-            "Dealer_True_Long": 30
-        },
-        {
-            "StockID": "6442",
-            "Name": "光聖            ",
-            "Foreign_True_Long": 63,
+            "StockID": "8271",
+            "Name": "宇瞻            ",
+            "Foreign_True_Long": 89,
             "Trust_True_Long": 1,
-            "Dealer_True_Long": 8
+            "Dealer_True_Long": 12
         },
         {
-            "StockID": "2428",
-            "Name": "興勤            ",
-            "Foreign_True_Long": 45,
+            "StockID": "3030",
+            "Name": "德律            ",
+            "Foreign_True_Long": 81,
             "Trust_True_Long": 1,
-            "Dealer_True_Long": 0
-        },
-        {
-            "StockID": "00646",
-            "Name": "元大S&P500      ",
-            "Foreign_True_Long": 35,
-            "Trust_True_Long": 320,
-            "Dealer_True_Long": 104
-        },
-        {
-            "StockID": "4904",
-            "Name": "遠傳            ",
-            "Foreign_True_Long": 20,
-            "Trust_True_Long": 18,
-            "Dealer_True_Long": 66
-        },
-        {
-            "StockID": "6214",
-            "Name": "精誠            ",
-            "Foreign_True_Long": 16,
-            "Trust_True_Long": 2,
-            "Dealer_True_Long": 0
-        },
-        {
-            "StockID": "2383",
-            "Name": "台光電          ",
-            "Foreign_True_Long": 8,
-            "Trust_True_Long": 55,
-            "Dealer_True_Long": 0
+            "Dealer_True_Long": 3
         },
         {
             "StockID": "3413",
             "Name": "京鼎            ",
-            "Foreign_True_Long": 3,
-            "Trust_True_Long": 6,
+            "Foreign_True_Long": 77,
+            "Trust_True_Long": 1,
+            "Dealer_True_Long": 1
+        },
+        {
+            "StockID": "2362",
+            "Name": "藍天            ",
+            "Foreign_True_Long": 67,
+            "Trust_True_Long": 1,
             "Dealer_True_Long": 0
         },
         {
-            "StockID": "5288",
-            "Name": "豐祥-KY         ",
-            "Foreign_True_Long": 2,
-            "Trust_True_Long": 20,
-            "Dealer_True_Long": 4
+            "StockID": "6414",
+            "Name": "樺漢            ",
+            "Foreign_True_Long": 35,
+            "Trust_True_Long": 0,
+            "Dealer_True_Long": 3
+        },
+        {
+            "StockID": "6139",
+            "Name": "亞翔            ",
+            "Foreign_True_Long": 33,
+            "Trust_True_Long": 0,
+            "Dealer_True_Long": 3
+        },
+        {
+            "StockID": "2337",
+            "Name": "旺宏            ",
+            "Foreign_True_Long": 33,
+            "Trust_True_Long": 7,
+            "Dealer_True_Long": 284
+        },
+        {
+            "StockID": "1477",
+            "Name": "聚陽            ",
+            "Foreign_True_Long": 21,
+            "Trust_True_Long": 156,
+            "Dealer_True_Long": 40
+        },
+        {
+            "StockID": "3533",
+            "Name": "嘉澤            ",
+            "Foreign_True_Long": 10,
+            "Trust_True_Long": 1,
+            "Dealer_True_Long": 1
+        },
+        {
+            "StockID": "2606",
+            "Name": "裕民            ",
+            "Foreign_True_Long": 6,
+            "Trust_True_Long": 296,
+            "Dealer_True_Long": 31
         }
     ]
 }
